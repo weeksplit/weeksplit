@@ -24,13 +24,9 @@ WeekSplit is not code-signed yet, so Windows warns you before you install it. Th
 
 Deleting from Kobo is permanent. Before your first deletion, keep your own export of the form from Kobo.
 
-## Source code
-
-The source code will be published in this repository the week after this beta, under the same licence.
-
 ## Licence
 
-WeekSplit is free software under the [MIT License](LICENSE). © 2026 Pyabalo Victor Komou.
+WeekSplit 1.0.0-beta.1 is free software under the [MIT License](LICENSE). Its source code is not published. © 2026 Pyabalo Victor Komou.
 
 WeekSplit is an independent project, not affiliated with or endorsed by KoboToolbox.
 

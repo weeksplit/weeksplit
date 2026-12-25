@@ -38,7 +38,7 @@ Website and user guide: https://weeksplit.github.io
 
 ## Licence, disclaimer and privacy
 
-WeekSplit is free software under the MIT License. The disclaimer and the privacy policy are in the app (**Settings → About**) and on the website. The source code will be published the week after this beta, under the same licence.
+WeekSplit 1.0.0-beta.1 is free software under the MIT License. Its source code is not published. The disclaimer and the privacy policy are in the app (**Settings → About**) and on the website.
 
 ## Contact
 
